@@ -1,0 +1,110 @@
+[
+  {
+    "id": "matter-intro",
+    "title": "Introduction to Matter",
+    "description": "Learn about the three states of matter and their properties through interactive demonstrations",
+    "type": "concept",
+    "subject": "science",
+    "grade": 6,
+    "duration": 15,
+    "points": 50,
+    "difficulty": "easy",
+    "prerequisites": [],
+    "imageUrl": "https://images.unsplash.com/photo-1554475901-4538ddfbccc2?ixlib=rb-4.0.3&w=400&h=300&fit=crop",
+    "content": {
+      "slides": [
+        {
+          "title": "What is Matter?",
+          "content": "Everything around us is made of matter. Matter is anything that has mass and takes up space.",
+          "imageUrl": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=400&h=300&fit=crop"
+        },
+        {
+          "title": "States of Matter",
+          "content": "Matter exists in three main states: solid, liquid, and gas.",
+          "imageUrl": "https://images.unsplash.com/photo-1629904853716-f0bc54eea481?w=400&h=300&fit=crop"
+        }
+      ]
+    }
+  },
+  {
+    "id": "matter-quiz",
+    "title": "Matter Quiz Challenge",
+    "description": "Test your knowledge with this interactive quiz about states of matter and molecular behavior",
+    "type": "quiz",
+    "subject": "science",
+    "grade": 6,
+    "duration": 10,
+    "points": 100,
+    "difficulty": "medium",
+    "prerequisites": ["matter-intro"],
+    "imageUrl": "https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=400&h=300&fit=crop",
+    "content": {
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Which of the following is NOT a state of matter?",
+          "options": ["Solid", "Liquid", "Gas", "Energy"],
+          "correctAnswer": 3,
+          "explanation": "Energy is not a state of matter. The three main states of matter are solid, liquid, and gas."
+        },
+        {
+          "id": "q2", 
+          "question": "What happens to water molecules when water freezes?",
+          "options": ["They move faster", "They move slower", "They disappear", "They become bigger"],
+          "correctAnswer": 1,
+          "explanation": "When water freezes, the molecules slow down and arrange themselves in a fixed pattern, forming ice."
+        }
+      ]
+    }
+  },
+  {
+    "id": "matter-matching",
+    "title": "States of Matter Match",
+    "description": "Drag and drop to match different substances with their correct states of matter",
+    "type": "matching",
+    "subject": "science", 
+    "grade": 6,
+    "duration": 8,
+    "points": 75,
+    "difficulty": "easy",
+    "prerequisites": ["matter-intro"],
+    "imageUrl": "https://images.unsplash.com/photo-1591267990532-e5bdb1b0ceb8?w=400&h=300&fit=crop",
+    "content": {
+      "pairs": [
+        {
+          "id": "ice",
+          "substance": "Ice",
+          "state": "solid",
+          "description": "Frozen water"
+        },
+        {
+          "id": "water",
+          "substance": "Water", 
+          "state": "liquid",
+          "description": "H₂O liquid"
+        },
+        {
+          "id": "steam",
+          "substance": "Steam",
+          "state": "gas", 
+          "description": "Water vapor"
+        }
+      ]
+    }
+  },
+  {
+    "id": "advanced-properties",
+    "title": "Advanced Properties of Matter",
+    "description": "Explore advanced concepts like density, pressure, and phase transitions",
+    "type": "video",
+    "subject": "science",
+    "grade": 6,
+    "duration": 20,
+    "points": 150,
+    "difficulty": "hard",
+    "prerequisites": ["matter-quiz"],
+    "imageUrl": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=400&h=300&fit=crop",
+    "locked": true,
+    "unlockCondition": "Complete Matter Quiz with 80% score"
+  }
+]

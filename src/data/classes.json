@@ -1,0 +1,65 @@
+[
+  {
+    "grade": 6,
+    "name": "Class 6",
+    "description": "Foundation subjects including Mathematics, Science, Social Studies and more",
+    "subjects": ["Mathematics", "Science", "Social Studies"],
+    "totalLessons": 20,
+    "color": "from-primary to-accent",
+    "icon": "fas fa-book-open"
+  },
+  {
+    "grade": 7,
+    "name": "Class 7", 
+    "description": "Advanced concepts in core subjects with practical applications",
+    "subjects": ["Chemistry", "Physics", "Biology"],
+    "totalLessons": 25,
+    "color": "from-green-500 to-emerald-400",
+    "icon": "fas fa-microscope"
+  },
+  {
+    "grade": 8,
+    "name": "Class 8",
+    "description": "Introduction to computer science and advanced mathematics",
+    "subjects": ["Computer Science", "Algebra"],
+    "totalLessons": 30,
+    "color": "from-orange-500 to-yellow-400",
+    "icon": "fas fa-laptop-code"
+  },
+  {
+    "grade": 9,
+    "name": "Class 9",
+    "description": "Preparation for secondary education with comprehensive curriculum",
+    "subjects": ["Advanced Mathematics", "Physics", "Chemistry", "Biology"],
+    "totalLessons": 35,
+    "color": "from-red-500 to-pink-500",
+    "icon": "fas fa-atom"
+  },
+  {
+    "grade": 10,
+    "name": "Class 10",
+    "description": "Board examination preparation with intensive study modules",
+    "subjects": ["Board Preparation", "Advanced Science", "Mathematics"],
+    "totalLessons": 40,
+    "color": "from-indigo-500 to-purple-500",
+    "icon": "fas fa-graduation-cap"
+  },
+  {
+    "grade": 11,
+    "name": "Class 11",
+    "description": "Higher secondary education with stream specialization",
+    "subjects": ["Pre-Engineering", "Advanced Mathematics", "Applied Physics"],
+    "totalLessons": 45,
+    "color": "from-teal-500 to-cyan-500",
+    "icon": "fas fa-calculator"
+  },
+  {
+    "grade": 12,
+    "name": "Class 12",
+    "description": "Final year preparation for competitive exams and higher education",
+    "subjects": ["Engineering Preparation", "Competitive Exams", "Advanced Sciences"],
+    "totalLessons": 50,
+    "color": "from-violet-500 to-purple-600",
+    "icon": "fas fa-trophy"
+  }
+]

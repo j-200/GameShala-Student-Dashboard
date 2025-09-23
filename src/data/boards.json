@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cbse",
+    "name": "CBSE",
+    "fullName": "Central Board of Secondary Education",
+    "description": "India's national board of education",
+    "color": "from-blue-600 to-blue-700",
+    "subjects": {
+      "6": ["Mathematics", "Science", "Social Science", "English", "Hindi"],
+      "7": ["Mathematics", "Science", "Social Science", "English", "Hindi"],
+      "8": ["Mathematics", "Science", "Social Science", "English", "Hindi", "Computer Science"],
+      "9": ["Mathematics", "Physics", "Chemistry", "Biology", "English", "Hindi"],
+      "10": ["Mathematics", "Physics", "Chemistry", "Biology", "English", "Hindi"],
+      "11": ["Mathematics", "Physics", "Chemistry", "Biology", "English", "Computer Science"],
+      "12": ["Mathematics", "Physics", "Chemistry", "Biology", "English", "Computer Science"]
+    }
+  },
+  {
+    "id": "icse",
+    "name": "ICSE",
+    "fullName": "Indian Certificate of Secondary Education",
+    "description": "English-medium education board",
+    "color": "from-green-600 to-green-700",
+    "subjects": {
+      "6": ["Mathematics", "Science", "History", "Geography", "English", "Hindi"],
+      "7": ["Mathematics", "Science", "History", "Geography", "English", "Hindi"],
+      "8": ["Mathematics", "Science", "History", "Geography", "English", "Hindi", "Computer Applications"],
+      "9": ["Mathematics", "Physics", "Chemistry", "Biology", "English", "Hindi"],
+      "10": ["Mathematics", "Physics", "Chemistry", "Biology", "English", "Hindi"],
+      "11": ["Mathematics", "Physics", "Chemistry", "Biology", "English", "Computer Science"],
+      "12": ["Mathematics", "Physics", "Chemistry", "Biology", "English", "Computer Science"]
+    }
+  },
+  {
+    "id": "chse",
+    "name": "CHSE",
+    "fullName": "Council of Higher Secondary Education",
+    "description": "Odisha state board of education",
+    "color": "from-purple-600 to-purple-700",
+    "subjects": {
+      "6": ["Mathematics", "Science", "Social Studies", "English", "Odia"],
+      "7": ["Mathematics", "Science", "Social Studies", "English", "Odia"],
+      "8": ["Mathematics", "Science", "Social Studies", "English", "Odia", "Computer Science"],
+      "9": ["Mathematics", "Physics", "Chemistry", "Biology", "English", "Odia"],
+      "10": ["Mathematics", "Physics", "Chemistry", "Biology", "English", "Odia"],
+      "11": ["Mathematics", "Physics", "Chemistry", "Biology", "English", "Computer Science"],
+      "12": ["Mathematics", "Physics", "Chemistry", "Biology", "English", "Computer Science"]
+    }
+  }
+]

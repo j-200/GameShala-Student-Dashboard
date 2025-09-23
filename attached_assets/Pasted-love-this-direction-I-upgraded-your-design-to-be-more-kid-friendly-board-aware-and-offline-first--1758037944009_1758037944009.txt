@@ -1,0 +1,120 @@
+love this direction. I upgraded your design to be more kid-friendly, board-aware, and offline-first, then included runnable code snippets for the most important pieces so you can drop them into a Vite + React + Tailwind project and have a working skeleton with 2 demo games (Quiz and a simple Matching). I also added several suggested improvements (adaptive difficulty, board → class flow, low-bandwidth mode, localization scaffolding, accessibility, teacher features).
+
+I kept things mobile-first and PWA/offline friendly. Below you’ll find:
+
+Improved folder & data structure (JSON-driven).
+
+Key UX additions (Boards first, profiles, adaptive difficulty, low-bandwidth).
+
+Short developer notes (PWA, IndexedDB ideas).
+
+Ready-to-run code snippets for core files:
+
+package.json (scripts)
+
+tailwind.config.cjs
+
+vite.config.js
+
+src/main.jsx
+
+src/App.jsx (React Router)
+
+src/context/ProgressContext.jsx
+
+src/hooks/usePoints.js and useBadges.js
+
+src/pages/Classes.jsx (board → class flow)
+
+src/pages/Subjects.jsx
+
+src/components/Header.jsx, BoardSelect.jsx, ClassCard.jsx, GameCard.jsx
+
+src/pages/Games/QuizGame.jsx (demo)
+
+src/pages/Games/MatchingGame.jsx (demo)
+
+src/serviceWorker.js (simple caching)
+
+src/data/classes.json and games.json
+
+Run instructions + quick notes to extend.
+
+1) Improved folder structure (JSON-driven & board-aware)
+src/
+  assets/
+    icons/
+    images/
+  components/
+    Header.jsx
+    Footer.jsx
+    BoardSelect.jsx
+    ClassCard.jsx
+    ProgressBar.jsx
+    BadgePopup.jsx
+    GameCard.jsx
+    AvatarPicker.jsx
+  pages/
+    Home.jsx
+    Classes.jsx        // board -> class -> subject flow
+    Subjects.jsx
+    Games/
+      QuizGame.jsx
+      MatchingGame.jsx
+      GameShell.jsx
+    Dashboard.jsx
+    TeacherDashboard.jsx
+    Profile.jsx
+  context/
+    ProgressContext.jsx
+  hooks/
+    usePoints.js
+    useBadges.js
+    useStreaks.js
+    useOfflineSync.js
+  data/
+    boards.json       // list of boards (CBSE, ICSE, CHSE, ...), mapping to syllabus variants
+    classes.json      // classes 6-12 with subject lists (per-board overrides)
+    games.json        // games metadata & point system
+    badges.json
+  utils/
+    idb.js            // lightweight IndexedDB wrappers (or use idb-keyval)
+    csvExport.js
+  App.jsx
+  main.jsx
+  serviceWorker.js
+  manifest.json
+
+2) UX & feature additions (what I added / improved)
+
+Boards-first flow: When user taps “Classes”, first choose Board (CBSE / ICSE / CHSE). Each board can enable/disable certain subjects and present board-specific examples/content.
+
+Profiles & Avatars: Simple local profiles (name + avatar) saved to LocalStorage; teacher selects student profile to view stats.
+
+Adaptive difficulty: Track accuracy and adjust question difficulty tiers (easy/medium/hard).
+
+Low Bandwidth Mode: A toggle to disable video and animations; loads low-res images.
+
+Localization scaffold: small i18n helper with English/Hindi/Odia placeholder strings.
+
+Accessibility: large hit targets, semantic elements, button focus, aria attributes for games.
+
+Offline-first: Service worker caches shell + JSON data + game assets; progress stored in IndexedDB; sync placeholder runs when online.
+
+Leaderboards (local): local leaderboard stored on device; teacher dashboard exports CSV.
+
+Teacher Analytics: sample aggregated metrics and CSV export.
+
+Confetti & Badges: when earning a badge show confetti animation (Framer Motion + lightweight confetti lib fallback).
+
+Lazy loading: heavy components (video, matching assets) use React.lazy + Suspense.
+
+Two demo games: Quiz (question -> options) and Matching (drag/drop simplified or click-to-match).
+
+3) Quick notes on offline & storage
+
+Use IndexedDB for resilience (idb-keyval or a tiny wrapper). Use LocalStorage for small things (preferences).
+
+serviceWorker.js should precache: index.html, main JS, tailwind CSS, data/*.json, game assets, fonts.
+
+Provide a simple sync() placeholder in useOfflineSync.js to handle pushing progress to server when online.

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "first-lesson",
+    "name": "First Steps",
+    "description": "Completed your first lesson",
+    "icon": "fas fa-baby",
+    "color": "from-green-400 to-emerald-500",
+    "condition": "lessons_completed >= 1",
+    "points": 25,
+    "rarity": "common"
+  },
+  {
+    "id": "quiz-master",
+    "name": "Quiz Master", 
+    "description": "Scored 100% on a quiz",
+    "icon": "fas fa-trophy",
+    "color": "from-yellow-400 to-orange-500",
+    "condition": "quiz_perfect_score >= 1",
+    "points": 50,
+    "rarity": "rare"
+  },
+  {
+    "id": "week-warrior",
+    "name": "Week Warrior",
+    "description": "7-day learning streak",
+    "icon": "fas fa-fire",
+    "color": "from-red-400 to-pink-500",
+    "condition": "streak >= 7",
+    "points": 75,
+    "rarity": "rare"
+  },
+  {
+    "id": "point-collector",
+    "name": "Point Collector",
+    "description": "Earned 1000+ points",
+    "icon": "fas fa-star",
+    "color": "from-blue-400 to-purple-500",
+    "condition": "total_points >= 1000",
+    "points": 100,
+    "rarity": "epic"
+  },
+  {
+    "id": "matching-master",
+    "name": "Matching Master",
+    "description": "Perfect score on matching game",
+    "icon": "fas fa-puzzle-piece",
+    "color": "from-orange-400 to-red-500",
+    "condition": "matching_perfect >= 1",
+    "points": 75,
+    "rarity": "rare"
+  },
+  {
+    "id": "consistent-learner",
+    "name": "Consistent Learner",
+    "description": "15-day learning streak",
+    "icon": "fas fa-medal",
+    "color": "from-purple-400 to-indigo-500",
+    "condition": "streak >= 15",
+    "points": 150,
+    "rarity": "epic"
+  },
+  {
+    "id": "science-explorer",
+    "name": "Science Explorer",
+    "description": "Completed 10 science lessons",
+    "icon": "fas fa-microscope",
+    "color": "from-green-400 to-teal-500",
+    "condition": "science_lessons >= 10",
+    "points": 125,
+    "rarity": "epic"
+  },
+  {
+    "id": "math-genius",
+    "name": "Math Genius",
+    "description": "Solved 50 math problems correctly",
+    "icon": "fas fa-calculator",
+    "color": "from-blue-400 to-cyan-500",
+    "condition": "math_problems >= 50",
+    "points": 200,
+    "rarity": "legendary"
+  },
+  {
+    "id": "speed-learner",
+    "name": "Speed Learner", 
+    "description": "Completed a lesson in under 5 minutes",
+    "icon": "fas fa-bolt",
+    "color": "from-yellow-400 to-yellow-600",
+    "condition": "fast_completion >= 1",
+    "points": 60,
+    "rarity": "rare"
+  },
+  {
+    "id": "perfectionist",
+    "name": "Perfectionist",
+    "description": "Achieved 100% on 5 different activities",
+    "icon": "fas fa-crown",
+    "color": "from-yellow-500 to-orange-600",
+    "condition": "perfect_scores >= 5",
+    "points": 250,
+    "rarity": "legendary"
+  }
+]

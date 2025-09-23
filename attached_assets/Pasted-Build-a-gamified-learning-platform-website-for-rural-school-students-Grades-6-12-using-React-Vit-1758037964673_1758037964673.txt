@@ -1,0 +1,109 @@
+Build a gamified learning platform website for rural school students (Grades 6–12) using React + Vite + TailwindCSS.
+It must be mobile-first, fast-loading, kid-friendly, and work offline.
+🛠 Tech Stack
+React + Vite (lightweight and fast).
+TailwindCSS for styling (responsive, mobile-first).
+React Router for navigation (/, /classes, /subjects/:id, /games/:id, /dashboard).
+LocalStorage / IndexedDB to save student progress offline.
+Service Worker for PWA support (offline caching).
+Framer Motion for smooth animations and transitions.
+📂 Recommended Folder Structure
+src/
+  components/
+    Header.jsx
+    Footer.jsx
+    ProgressBar.jsx
+    BadgePopup.jsx
+    GameCard.jsx
+  pages/
+    Home.jsx
+    Classes.jsx
+    Subjects.jsx
+    Games.jsx
+    Dashboard.jsx
+  data/
+    classes.json       // class names & subjects
+    games.json         // game data & point system
+    badges.json        // badge definitions
+  hooks/
+    usePoints.js       // custom hook to track points
+    useBadges.js       // custom hook for badges
+  context/
+    ProgressContext.jsx // global context for progress tracking
+  assets/
+    icons/            // subject icons
+    images/           // hero illustrations
+  App.jsx
+  main.jsx
+  serviceWorker.js
+This keeps the project organized and easy to scale later.
+🏠 Landing Page
+Header: Logo + Nav (Home, Classes, Games, Dashboard).
+Hero Section:
+Title: “Welcome to Gamified Learning 🎮📚”
+Subtitle: “Learn STEM with Fun Games & Quizzes!”
+CTA button → goes to Class Selection.
+Multilingual Toggle: English + placeholder for Hindi/Odia.
+Quick Subject Cards with icons & hover animations.
+📚 Class Selection
+Colorful cards for Classes 6–12 (grid layout).
+Expand on click → show Subjects for that class.
+🧪 Subject Page
+Show subject cards (Math, Science, Physics, Chemistry, Biology, Computer).
+Each subject card → shows 6 game/lesson cards.
+Lesson Structure:
+Concept (short explanation + image)
+Example (interactive demo)
+Quiz/Game (+10 points per correct answer)
+🎮 Game Section
+6 mini-games per subject (quiz, drag-drop, matching game).
+Show progress bar (0–500).
+When points ≥ 500, unlock:
+Higher Course Video card (dummy YouTube embed).
+After video → unlock Exam Question Practice Card.
+🏆 Gamification
+Points System:
++10 points per correct quiz
++50 per lesson completion
+Badges:
+“First Lesson Completed”
+“5-Day Streak”
+“Top Scorer”
+(Show animated confetti popup when earned.)
+Leaderboard (local): Show top scorers on the device.
+Daily Streak Tracker (encourages logging in daily).
+👩‍🏫 Teacher Dashboard
+Simple login (username + PIN).
+Show:
+Total points earned per student
+Lessons completed
+Quiz scores
+Time spent learning
+Export as CSV (dummy data for now).
+🎨 UI/UX
+Bright colors, large buttons, playful fonts (perfect for kids).
+Responsive grid layout for small Android devices.
+Animations:
+Hover effects (scale, shadow).
+Smooth page transitions with Framer Motion.
+Fun confetti when a badge is unlocked.
+Lightweight assets for fast loading.
+🌐 Offline Support
+Service Worker: Cache lessons, games, and assets for offline access.
+LocalStorage: Store points, streaks, and badges.
+Sync Function: Placeholder to push progress to server when online.
+🧩 Extra Developer Features
+JSON-driven content: All classes, subjects, games are stored in data/ folder for easy updates.
+Context API: Manage points and progress globally.
+Custom hooks for reusability (usePoints, useBadges).
+Lazy loading for heavy components (videos, games) for better performance.
+📦 Deliverables
+✅ Fully working React + Tailwind project with:
+Landing page → Class → Subject → Game flow.
+Progress tracker + badges + streaks.
+Unlockable video & exam section.
+At least 2 working demo games (quiz or puzzle).
+Teacher dashboard with dummy analytics & CSV export.
+Offline-ready (PWA).
+Clean code structure with comments.
+This version gives you everything you asked for plus extra structure, animations, hooks, and scalability — so you can keep improving it later without a messy codebase.
